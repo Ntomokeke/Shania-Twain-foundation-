@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shania Twain Foundation — Help Feed Children</title>
+  <meta name="description" content="Support Shania Twain Foundation's hunger relief programs for children in Africa." />
+
+  <!-- Simple colorful styles -->
+  <style>
+    :root{
+      --accent1:#ff6b6b;
+      --accent2:#ffd93d;
+      --accent3:#6be5d6;
+      --bg:#f7f9fc;
+      --card:#ffffff;
+      --muted:#56647a;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(120deg,var(--accent3) 0%, #f0f0ff 60%);color:#102028}
+    header{background:linear-gradient(90deg, rgba(255,107,107,0.15), rgba(107,229,214,0.08));backdrop-filter: blur(4px);padding:18px 24px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(45deg,var(--accent1),var(--accent3));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:18px}
+    nav a{margin:0 10px;color:#102028;text-decoration:none;font-weight:600}
+    .container{max-width:1000px;margin:28px auto;padding:0 18px}
+    .hero{display:flex;gap:24px;align-items:center}
+    .hero-left{flex:1}
+    .hero-right{flex:1;display:flex;flex-direction:column;gap:12px}
+    h1{margin:0;font-size:32px}
+    p.lead{color:var(--muted);margin-top:8px}
+    .cta{display:inline-block;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(16,32,40,0.08)}
+    .section{margin:40px 0;padding:18px;background:var(--card);border-radius:14px;box-shadow:0 8px 30px rgba(16,32,40,0.06)}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    img.responsive{width:100%;height:220px;object-fit:cover;border-radius:10px}
+    label{display:block;margin:8px 0;font-weight:600}
+    input[type="text"], input[type="number"]{width:100%;padding:10px;border-radius:8px;border:1px solid #e4e8ef}
+    button{padding:10px 14px;border-radius:8px;border:0;cursor:pointer;font-weight:700}
+    .donate-actions{display:flex;gap:12px;align-items:center}
+    .small{font-size:13px;color:var(--muted)}
+    footer{padding:18px;text-align:center;color:var(--muted);font-size:14px}
+    @media(max-width:800px){
+      .grid{grid-template-columns:1fr}
+      .hero{flex-direction:column}
+      .hero-right{order:-1}
+      img.responsive{height:180px}
+    }
+  </style>
+
+  <!-- QRCode library (lightweight) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo">ST</div>
+    <div>
+      <div style="font-weight:800">Shania Twain Foundation</div>
+      <div style="font-size:13px;color:var(--muted)">Feeding hope, one child at a time</div>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#impact">Impact</a>
+    <a href="#donate">Donate</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="container" id="home">
+  <section class="hero">
+    <div class="hero-left">
+      <h1>Help feed a child today</h1>
+      <p class="lead">Shania Twain Foundation works with local partners to deliver nutritious meals, clean water, and medical care to children in urgent need across Africa.</p>
+      <p style="margin-top:18px">
+        <a class="cta" href="#donate">Donate with Bitcoin</a>
+      </p>
+    </div>
+
+    <div class="hero-right">
+      <!-- Example image — replace with your preferred licensed photo -->
+      <img class="responsive" src="https://www.globalgiving.org/pfil/18989/photodetail_small.jpg" alt="Children receiving food" />
+      <div style="font-size:13px;color:var(--muted)">Sample images are illustrative. Replace with licensed images and proper consent.</div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About</h2>
+    <p class="small">Shania Twain Foundation is a charity focused on emergency food relief, child nutrition programs, and long-term community resilience projects across affected regions. We partner with local NGOs to ensure donations are used efficiently and respectfully.</p>
+    <div class="grid" style="margin-top:12px">
+      <div>
+        <h3>Our Approach</h3>
+        <ul>
+          <li>Rapid emergency response</li>
+          <li>Community-led nutrition programs</li>
+          <li>Monitoring & accountability</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Photos</h3>
+        <img class="responsive" src="https://www.redcross.org/content/dam/redcross/atg/images/Global/hunger_response.jpg" alt="Red Crescent providing food" />
+      </div>
+    </div>
+  </section>
+
+  <section id="impact" class="section">
+    <h2>Impact</h2>
+    <p class="small">Your gift delivers immediate meals, therapeutic food, and supplies. We publish impact reports and receipts for larger donations on request.</p>
+
+    <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+      <div style="flex:1;min-width:220px;background:linear-gradient(180deg,#fff,#f7fff8);padding:12px;border-radius:10px">
+        <strong>1,200+</strong><div class="small">meals distributed this month</div>
+      </div>
+      <div style="flex:1;min-width:220px;background:linear-gradient(180deg,#fff,#fff8ff);padding:12px;border-radius:10px">
+        <strong>3</strong><div class="small">local partners supported</div>
+      </div>
+      <div style="flex:1;min-width:220px;background:linear-gradient(180deg,#fff,#fff6f6);padding:12px;border-radius:10px">
+        <strong>Monthly reports</strong><div class="small">published for transparency</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="donate" class="section">
+    <h2>Donate (Bitcoin)</h2>
+    <p class="small">Enter an amount in BTC and click "Generate Payment" to produce a bitcoin URI and QR code. Donors can scan the QR code with their wallet app or click the link to open a wallet supporting bitcoin: URIs.</p>
+
+    <div style="max-width:720px;margin-top:12px">
+      <label for="btcAddress">1Lv27zsif3g6XwPF4q6r9LoHLQ3CqjQQfE</label>
+      <input id="btcAddress" type="text" value="YOUR_BITCOIN_ADDRESS_HERE" />
+
+      <label for="amountBtc">Amount (BTC)</label>
+      <input id="amountBtc" type="number" step="0.000001" placeholder="0.001" />
+
+      <div style="margin-top:12px" class="donate-actions">
+        <button id="genBtn" style="background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white">Generate Payment</button>
+        <button id="copyBtn" style="background:#fff;border:1px solid #e4e8ef">Copy URI</button>
+        <div id="status" class="small" style="margin-left:8px"></div>
+      </div>
+
+      <div style="margin-top:18px;display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap">
+        <div id="qrcode" style="padding:12px;background:#fff;border-radius:10px;box-shadow:0 6px 18px rgba(16,32,40,0.04)"></div>
+        <div style="min-width:220px">
+          <div style="background:#fff;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(16,32,40,0.04)">
+            <div style="font-weight:700">Payment URI</div>
+            <div id="uriText" style="word-break:break-all;max-width:320px;color:var(--muted);margin-top:8px"></div>
+            <a id="uriLink" style="display:inline-block;margin-top:10px;text-decoration:none;color:var(--accent1);font-weight:700"></a>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:12px" class="small">Note: Replace the placeholder address above with your actual Bitcoin address before sharing. For large amounts, include a memo off-chain or contact us for a receipt.</div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p class="small">Email: <strong>contact@shaniatwainfoundation.org</strong> (sample). For partnerships, transparency requests, or bank transfers, reach out via the address above.</p>
+    <div class="grid" style="margin-top:12px">
+      <div>
+        <h3>Office</h3>
+        <p class="small">Sample HQ, City — we work with local partners across affected regions.</p>
+      </div>
+      <div>
+        <h3>Follow</h3>
+        <p class="small">Socials: Replace with your real accounts.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> Shania Twain Foundation — All rights reserved. Please use images responsibly and ensure consent or licensing when using photos of vulnerable people.
+</footer>
+
+<script>
+  // Set year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // QR + generate logic
+  const qrcodeContainer = document.getElementById('qrcode');
+  let qr;
+
+  function clearQR(){
+    qrcodeContainer.innerHTML = '';
+  }
+
+  function generatePayment(){
+    const addr = document.getElementById('btcAddress').value.trim();
+    const amount = document.getElementById('amountBtc').value.trim();
+    if(!addr){
+      alert('Please enter your Bitcoin address in the field above (replace placeholder).');
+      return;
+    }
+    // Build bitcoin URI: bitcoin:<address>?amount=<amount>
+    let uri = 'bitcoin:' + encodeURIComponent(addr);
+    if(amount && !isNaN(amount) && Number(amount) > 0){
+      // ensure decimal uses dot
+      uri += '?amount=' + Number(amount);
+    }
+    // Show URI and link
+    document.getElementById('uriText').textContent = uri;
+    const uriLink = document.getElementById('uriLink');
+    uriLink.href = uri;
+    uriLink.textContent = 'Open in wallet';
+
+    // Create QR
+    clearQR();
+    try{
+      qr = new QRCode(qrcodeContainer, {
+        text: uri,
+        width: 180,
+        height: 180,
+        colorDark : "#000000",
+        colorLight : "#ffffff",
+        correctLevel : QRCode.CorrectLevel.H
+      });
+      document.getElementById('status').textContent = 'QR generated';
+    } catch(e){
+      document.getElementById('status').textContent = 'QR generation failed';
+    }
+  }
+
+  document.getElementById('genBtn').addEventListener('click', generatePayment);
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    const text = document.getElementById('uriText').textContent;
+    if(!text) {
+      alert('Generate a payment URI first.');
+      return;
+    }
+    navigator.clipboard?.writeText(text).then(()=> {
+      alert('Payment URI copied to clipboard.');
+    }).catch(()=> {
+      alert('Could not copy — select & copy manually.');
+    });
+  });
+
+  // Pre-fill example amount (optional)
+  document.getElementById('amountBtc').value = '';
+</script>
+
+</body>
+</html>
